@@ -78,10 +78,73 @@
                 </p>
             </article>
 
+            <br>
+
+            <article class="card">
+                <h2>Ota yhteyttä!</h2>
+                <p>
+                    Tähdellä (*) merkityt kohdat ovat pakollisia!
+                </p>
+
+                <p>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Yhteystiedot</legend>
+                        <div class="kentta">
+                            <label for="nimi">Nimesi <span class="pakollinen">*</span></label>
+                            <input type="text" id="nimi" name="kokonimi" placeholder="Etunimi Sukunimi"
+                                autocomplete="name" maxlength="100" required>
+                        </div>
+                        <div class="kentta">
+                            <label for="sposti">Sähköposti <span class="pakollinen">*</span></label>
+                            <input type="email" id="sposti" name="sposti" placeholder="etunimi.sukunimi@domain.com"
+                                autocomplete="email" maxlength="100" required>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Terveisesi </legend>
+                        <label for="terveiset">Viestin aihe <span class="pakollinen">*</span></label>
+                        <select name="terveiset" id="terveiset">
+                            <option value="#">Valitse aihe</option>
+                            <option value="matkustus">Matkustaminen</option>
+                            <option value="valuutta">Valuutta</option>
+                            <option value="majoitus">Majoittuminen</option>
+                            <option value="nahtayydet">Nähtävyydet</option>
+                            <option value="hinnat">Hintataso</option>
+                            <option value="jokumuu">Jokin muu</option>
+                        </select>
+
+                        <div class="valinta">
+                            <input type="radio" id="kyllavastaus" name="vastaus" value="kyllavastaus" required>
+                            <label for="kyllavastaus">Toivon vastausta</label>
+                        </div>
+                        <div class="valinta">
+                            <input type="radio" id="eivastausta" name="vastaus" value="eivastausta">
+                            <label for="eivastausta">En kaipaa vastausta</label>
+                        </div>
+                        <br>
+                        <div class="kentta">
+                            <label for="viesti">Kirjoita viestisi: <span class="pakollinen">*</span></label>
+                            
+                            <textarea name="viesti" id="viesti" rows="4" placeholder="Kirjoita viestisi ..."></textarea>
+                        </div>
+                        <div class="ehdot">
+                            <input type="checkbox" id="ehdot" name="ehdot" value="hyvaksytty" required>
+                            <label for="hyvantavan">Viestini on hyvän tavan mukainen <span
+                                    class="pakollinen">*</span></label>
+                        </div>
+                    </fieldset>
+                    <div class="painikkeet">
+                        <button type="submit">Lähetä</button>
+                        <button type="reset" class="tyhjenna">Tyhjennä</button>
+                    </div>
+                    </p>
+            </article>
+
         </main>
 
         <footer class="footer">
-            <p class="alareuna">Harjoitustyö Web-kehittämisen perusteet -opintojaksolle - &copy; Anniina Kallioinen
+            <p class="alareuna">Harjoitustyö Web-kehittämisen perusteet -opintojaksolle &copy; Anniina Kallioinen
             </p>
         </footer>
 

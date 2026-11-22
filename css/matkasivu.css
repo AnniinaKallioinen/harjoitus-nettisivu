@@ -235,3 +235,24 @@ button:hover {
     color: white;
     border: 1px solid #D5DBCC;
 }
+
+table {
+    width: 100%;
+    border: 1px solid #55574d;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid #55574d;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #D5DBCC;
+}
+
+thead {
+    background-color: #B9A691;
+    color: #55574d;
+}

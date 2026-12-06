@@ -141,7 +141,12 @@ p {
 img {
     border-radius: 7px;
     border: 1px solid #7D7D7D;
-    box-shadow: 0 3px 8px rgba(47, 47, 47, 0.3)
+    box-shadow: 0 3px 8px rgba(47, 47, 47, 0.3);
+}
+
+video {
+    max-width: 100%;
+    height: auto;
 }
 
 .takaisin-ylos  {
@@ -255,4 +260,27 @@ tbody tr:nth-child(even) {
 thead {
     background-color: #B9A691;
     color: #55574d;
+}
+
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas: 
+           "logo"
+           "banner"
+           "content"
+           "footer";
+        width: 100%;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .logo {
+        font-size: 10px;
+    }
+
+
 }

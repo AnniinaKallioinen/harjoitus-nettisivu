@@ -275,6 +275,18 @@ thead {
     .sidebar a {
         padding: 12px 5px;
     }
+
+    .main {
+        padding: 8px;
+    }
+
+    .card {
+    padding: 10px;
+    }
+
+    form {
+    padding: 10px;
+    }
 }
 
 @media (max-width: 700px) {
@@ -315,6 +327,22 @@ thead {
     }
 
     .main {
+        padding: 8px;
+    }
+
+    .card {
         padding: 10px;
+    }
+
+    form {
+        padding: 10px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 4px 2px;
     }
 }
